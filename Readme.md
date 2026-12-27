@@ -134,7 +134,7 @@ My personal portfolio website showcasing my projects, skills, achievements, and 
 </p>
 -->
 ---
-
+<!--
  ## 📈 Contribution Activity
 
 <p align="center">
@@ -142,7 +142,7 @@ My personal portfolio website showcasing my projects, skills, achievements, and 
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=payal-tyagi07&theme=high-contrast&bg_color=0D1117&color=8B5CF6&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" />
   </a>
 </p> 
-
+-->
 ---
 
 (* ## 🐍 Contribution Snake
